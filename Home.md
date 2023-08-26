@@ -34,7 +34,7 @@ Welcome to the EasyRefreshToken wiki!
 
 - You can specify a lifetime of the Service (the default is Scoped).
 - For `MaxNumberOfActiveDevices` use `MaxNumberOfActiveDevices.Configure()`.
-- Note: when changing options, I highly recommend cleaning the table with `Clear`
+- Note: When changing options, I highly recommend cleaning the table with `Clear`
 
 **EF Core RefreshToken:**
 - Create your own class `MyRefreshToken` and add to it the properties you want and make it inherit from `RefreshToken<TUser, TKey>`
