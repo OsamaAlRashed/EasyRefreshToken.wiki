@@ -1,6 +1,6 @@
 Welcome to the EasyRefreshToken wiki!
 
-### 4. Documentation
+### Documentation
 
 - You should make your `TUser` inherit from `IUser`.
 - Use `IUser<TKey>` if the key of your User is not `string` 
