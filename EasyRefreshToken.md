@@ -1,4 +1,4 @@
-#EasyRefershToken 
+# EasyRefershToken
 [![Code Size](https://img.shields.io/github/languages/code-size/OsamaAlRashed/EasyRefreshToken)](https://github.com/OsamaAlRashed/EasyRefreshToken)
 [![NuGet Package](https://img.shields.io/nuget/v/EasyRefreshToken.svg)](https://www.nuget.org/packages/EasyRefreshToken)
 [![License](https://img.shields.io/github/license/OsamaAlRashed/EasyRefreshToken.svg)](https://github.com/OsamaAlRashed/EasyRefreshToken/blob/main/LICENSE)
@@ -6,7 +6,7 @@
 
 EasyRefreshToken is a .NET library that provides an easy-to-use token service for refreshing access tokens in ASP.NET Core applications. It offers a flexible and customizable solution for managing refresh tokens, token expiration, preventing simultaneous logins, and more.
 
-#Documentation
+## Documentation
 
 - You should make your `TUser` inherit from `IUser`.
 - Use `IUser<TKey>` if the key of your User is not `string` 
